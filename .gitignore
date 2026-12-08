@@ -1,0 +1,6 @@
+cat << 'EOF' >> .gitignore
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+EOF

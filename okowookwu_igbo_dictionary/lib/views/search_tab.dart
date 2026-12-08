@@ -173,7 +173,10 @@ class SearchTabState extends State<SearchTab> {
           ),
         );
       case SearchStatus.idle:
-        return const AppStateView(title: 'Dee ihe ị na-achọ');
+        return const AppStateView(
+          title: 'Dee ihe ị na-achọ',
+          message: 'Search in Igbo or English',
+        );
       case SearchStatus.success:
         return ListView.builder(
           itemCount: _results.length + 1,
