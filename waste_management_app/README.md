@@ -1,6 +1,6 @@
 # Rule-Based Dispatch & Service-Level Accountability System (Lagos Municipal Waste Management)
 
-A cross-platform Flutter & Dart application prototype for municipal waste reporting, rule-based Private Sector Participation (PSP) contractor dispatch, Service-Level Agreement (SLA) accountability monitoring, and operational scenario simulation across selected Lagos State wards[cite: 2, 9, 10, 50, 55].
+A cross-platform Flutter & Dart application prototype for municipal waste reporting, rule-based Private Sector Participation (PSP) contractor dispatch, Service-Level Agreement (SLA) accountability monitoring, and operational scenario simulation across selected Lagos State wards.
 
 > **Academic Context:** Developed as part of **CSC 333 (Computer Research Methodology)** at the Department of Computer Science, Lagos State University (LASU), Ojo (December 2026).
 
